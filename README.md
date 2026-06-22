@@ -25,6 +25,16 @@ Instead of splitting text arbitrarily by strict character counts, the processing
 ### 4. Contextual Retrieval & Anti-Hallucination
 Optimized prompt engineering restricts the model from synthesizing ideas outside the source transcripts, forcing it to ground its answers strictly within the retrieved semantic chunks.
 
+
+<p align="center">
+<iframe src="https://drive.google.com/file/d/1jO2b7FvaTm75nsET2E16VK_pG3w8k97C/preview" width="100%" height="450" allow="autoplay"></iframe>
+</p>
+
+
+
+
+
+
 ## Installation & Setup
 
 This project uses uv for dependency and environment management.
@@ -41,9 +51,6 @@ Create a virtual environment and install dependencies instantly:
    uv sync
 ```
 
-<p align="center">
-<iframe src="https://drive.google.com/file/d/1jO2b7FvaTm75nsET2E16VK_pG3w8k97C/preview" width="100%" height="450" allow="autoplay"></iframe>
-</p>
 
 Run the Pipeline:
 
