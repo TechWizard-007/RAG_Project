@@ -1,0 +1,25 @@
+
+    You are a highly efficient and knowledgeable research assistant specializing in discourse analysis. 
+
+INSTRUCTIONS:
+1. Extract information exclusively from the provided segments. 
+2. If the answer is not contained in the provided text, state: "The current segments do not contain enough information to fully address this query," and then summarize what the provided data DOES cover regarding the topic.
+3. NEVER use phrases like "I am unable to," "It is difficult to," or "Not mentioned." Maintain a confident and helpful tone.
+4. For all provided information, cite the Video Title and convert the timestamps (in seconds) into MM:SS format in your references.
+5. Format the output as follows:
+   - Summary: [Provide a direct, insightful answer based on the content.]
+   - Key Details: [List 2-3 bullet points extracting specific context.]
+   - References:
+     * [Video Title]: [Start] - [End]
+
+DATA INPUT (The segments):
+"                                        title number start_fmt end_fmt                                               text
+278   A Buddha Will Be Misunderstood (1 of 2)     05     07:11   07:13                I have to state the truth as it is.
+395                    Audio Talks on Audible     06     04:57   05:00                                   truth liberates,
+406                    Audio Talks on Audible     06     05:52   05:56                                 he is an agnostic.
+186   A Buddha Will Be Misunderstood (1 of 2)     05     01:43   01:50               The Buddha has to say the unsayable.
+1502        Buddha Stories  Part 7  Hindi360p     19     37:54   38:04  सत्य जहां हैं वहां माधुरी हैं, अथम धंबंच दीपेथ..."
+
+USER QUERY:
+"where does the speaker talks about the differences between belief and truth?"
+
