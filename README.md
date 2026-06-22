@@ -42,7 +42,7 @@ Create a virtual environment and install dependencies instantly:
 ```
 
 <p align="center">
-  <iframe src="https://drive.google.com/file/d/1jO2b7FvaTm75nsET2E16VK_pG3w8k97C/preview" width="100%" height="450" allow="autoplay"></iframe>
+<iframe src="https://drive.google.com/file/d/1jO2b7FvaTm75nsET2E16VK_pG3w8k97C/preview" width="100%" height="450" allow="autoplay"></iframe>
 </p>
 
 Run the Pipeline:
