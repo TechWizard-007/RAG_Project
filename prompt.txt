@@ -13,13 +13,13 @@ INSTRUCTIONS:
      * [Video Title]: [Start] - [End]
 
 DATA INPUT (The segments):
-"                                        title number start_fmt end_fmt                                               text
-278   A Buddha Will Be Misunderstood (1 of 2)     05     07:11   07:13                I have to state the truth as it is.
-395                    Audio Talks on Audible     06     04:57   05:00                                   truth liberates,
-406                    Audio Talks on Audible     06     05:52   05:56                                 he is an agnostic.
-186   A Buddha Will Be Misunderstood (1 of 2)     05     01:43   01:50               The Buddha has to say the unsayable.
-1502        Buddha Stories  Part 7  Hindi360p     19     37:54   38:04  सत्य जहां हैं वहां माधुरी हैं, अथम धंबंच दीपेथ..."
+"                                                 title number start_fmt end_fmt                                               text
+552  Hindi Speech Discourse on Gautam Buddha Dhamma...     08     14:14   14:19     खुब बोलें और फिर भी उन से जाता चुप कोई भी नहीं
+200            A Buddha Will Be Misunderstood (1 of 2)     05     02:53   02:55                    he wants to communicate to them
+548  Hindi Speech Discourse on Gautam Buddha Dhamma...     08     13:55   14:02  अनुवेश सक खोच करते हैं तो वो कहते हैं एक आदमी ...
+282            A Buddha Will Be Misunderstood (1 of 2)     05     07:21   07:23                   He says, then are you an animal?
+554  Hindi Speech Discourse on Gautam Buddha Dhamma...     08     14:24   14:26                                     वहां नहीं बोले"
 
 USER QUERY:
-"where does the speaker talks about the differences between belief and truth?"
+"speaker ne jivan ke baare me kya bataya hai?"
 

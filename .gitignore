@@ -1,0 +1,8 @@
+.venv/
+RAGEnv/
+__pycache__/
+dataCopy/
+jsons/
+TheKnowledgeAudio/
+TheKnowledgeVideo/
+embeddings.joblib
