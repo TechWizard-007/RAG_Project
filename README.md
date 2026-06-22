@@ -26,14 +26,6 @@ Instead of splitting text arbitrarily by strict character counts, the processing
 Optimized prompt engineering restricts the model from synthesizing ideas outside the source transcripts, forcing it to ground its answers strictly within the retrieved semantic chunks.
 
 
-<p align="center">
-<iframe src="https://drive.google.com/file/d/1jO2b7FvaTm75nsET2E16VK_pG3w8k97C/preview" width="100%" height="450" allow="autoplay"></iframe>
-</p>
-
-
-
-
-
 
 ## Installation & Setup
 
@@ -57,3 +49,8 @@ Run the Pipeline:
 ```bash
    uv run python processIncoming.py
 ```
+
+
+### DEMO VIDEO
+
+[![Watch the Demo](https://img.shields.io/badge/▶_Watch-Demo_Video-red?style=for-the-badge&logo=googledrive)](https://drive.google.com/file/d/1jO2b7FvaTm75nsET2E16VK_pG3w8k97C/view)
