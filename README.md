@@ -2,7 +2,7 @@
 
 A specialized Retrieval-Augmented Generation (RAG) pipeline engineered to perform deep semantic search, context retrieval, and synthesis over highly abstract, long-form audio transcripts. 
 
-While traditional RAG systems excel at structured corporate documents, this project explores the technical boundaries of handling non-linear, metaphorical, and deeply conceptual human discourse—benchmarked against a multi-hour audio lecture series.
+*While traditional RAG systems excel at structured corporate documents, this project explores the technical boundaries of handling non-linear, metaphorical, and deeply conceptual human discourse—benchmarked against a multi-hour audio lecture series.*
 
 ## Tech Stack
 * Language/Framework: Python 3.12 (necessary for CUDA Support for your GPU)
@@ -54,3 +54,5 @@ Run the Pipeline:
 ### DEMO VIDEO
 
 [![Watch the Demo](https://img.shields.io/badge/▶_Watch-Demo_Video-red?style=for-the-badge&logo=googledrive)](https://drive.google.com/file/d/1jO2b7FvaTm75nsET2E16VK_pG3w8k97C/view)
+
+https://github.com/user-attachments/assets/fcf8924b-7afe-4701-a828-15a34d999ac0
