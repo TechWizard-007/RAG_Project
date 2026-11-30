@@ -6,3 +6,7 @@ jsons/
 TheKnowledgeAudio/
 TheKnowledgeVideo/
 embeddings.joblib
+synthesized.mp3
+op.json
+prompt.txt
+response.txt
